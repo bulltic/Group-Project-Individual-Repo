@@ -91,6 +91,26 @@ Second Group Meeting (11/3): Aaron Bestler (myself), Jack Curless, Owen McGrath,
 - After fixing the cabling problem with the sensor, ran two iterations of the training data script
 - Concluded this meeting
 
+Third Group Meeting (11/19): Aaron Bestler, Uriah Blair, Owen McGrath, Jon Hubal (Jack Curless left early for Thanksgiving break)
+- Connected the sensor to the Raspberry Pi 5
+- Trained model on crawling, and falling
+- Trained the model on the data collected from crawling, falling, walking, and empty room
+- Tested the model
+- The model REALLY sucked horribly
+- Moved to Old Union
+- Reset everything up
+- Validated sensor is working again
+- Retrained the data with more iterations (Uriah Blair left to work)
+- The model still sucks after retraining it
+- Upon further research we found out the sensor cannot detect change in height so we removed the crawling option and changed it to standing still
+- Changed the fields in data_logger.py and test6.py to reflect crawling being standing still now
+- Removed the falling class from the AI training file to simplify
+- Retrained the model (Owen left for dinner around this point)
+- Model is in a "workable" state
+- Had Gemini create a script that displayed the data 
+- Tested the script, it works great as the final product for the project. File is named finished_product.py 
+- Meeting concluded
+
 ## Sensor Stand
 
 A team member designed a **3D-printed stand** to hold the HLK-LD2450 upright. The project document includes photographs of the stand and a sensor dimension diagram.
