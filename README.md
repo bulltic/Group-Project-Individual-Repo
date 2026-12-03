@@ -91,7 +91,7 @@ Second Group Meeting (11/3): Aaron Bestler (myself), Jack Curless, Owen McGrath,
 - After fixing the cabling problem with the sensor, ran two iterations of the training data script
 - Concluded this meeting
 
-Third Group Meeting (11/19): Aaron Bestler, Uriah Blair, Owen McGrath, Jon Hubal (Jack Curless left early for Thanksgiving break)
+Third Group Meeting (11/19): Aaron Bestler (myself), Uriah Blair, Owen McGrath, Jon Hubal (Jack Curless left early for Thanksgiving break)
 - Connected the sensor to the Raspberry Pi 5
 - Trained model on crawling, and falling
 - Trained the model on the data collected from crawling, falling, walking, and empty room
